@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Qualia 颗粒 · Investor Brief——AI 时代最稀缺的不是智能，而是主体性。语音无感捕获第一人称经验，AI 共创沉淀为可回看的个人记忆：Personal Memory OS。" />
+  <title>Qualia 颗粒 · Investor Brief</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307060a'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23c4a574'/%3E%3Ccircle cx='24' cy='9' r='2' fill='%238b5cf6'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&family=Syne:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="investors.css" />
+</head>
+<body class="investor-body">
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav-brand" href="#top">Qualia<span class="nav-brand-cn">颗粒</span></a>
+    <nav class="nav-links" aria-label="页面导航">
+      <a href="#why">时机</a>
+      <a href="#product">产品</a>
+      <a href="#moat">壁垒</a>
+      <a href="#proof">验证</a>
+      <a href="#market">市场</a>
+      <a href="#team">团队</a>
+      <a class="nav-cta" href="#ask">The Ask</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ============ 1. Hero · Thesis + Stage ============ -->
+    <section class="hero hero-investor" aria-label="开场">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="hero-glow hero-glow--amber"></div>
+        <div class="hero-glow hero-glow--violet"></div>
+        <div class="hero-window"></div>
+      </div>
+      <!-- 视觉主秀 1：颗粒粒子场（语音波形凝聚成颗粒） -->
+      <canvas class="hero-canvas" id="grainField" aria-hidden="true"></canvas>
+
+      <div class="hero-content">
+        <p class="hero-kicker">Qualia 颗粒 · Investor Brief</p>
+        <h1 class="hero-thesis">
+          AI 时代最稀缺的<br />不是智能，而是<em>主体性</em>。
+        </h1>
+        <p class="hero-category">
+          <strong>Personal Memory OS</strong>：睡前 3 分钟语音，把今天说清楚——AI 共创成篇，沉淀为可回看的记忆。
+          <span class="hero-category-plain">ICP：25–35 岁高敏感城市青年。</span>
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#product">看产品演示</a>
+          <a class="btn btn-ghost" href="#ask">融资诉求</a>
+        </div>
+      </div>
+
+      <!-- Stage 条：5 秒答清「什么阶段」 -->
+      <div class="stage-strip" aria-label="当前阶段">
+        <div class="stage-item">
+          <span class="stage-k">阶段</span>
+          <span class="stage-v">种子内测收口 · 进入迭代</span>
+        </div>
+        <div class="stage-item stage-item--live">
+          <span class="stage-k">留存基线</span>
+          <span class="stage-v"><span class="live-dot" aria-hidden="true"></span>D1 50% · D7 30% · 中信号</span>
+        </div>
+        <div class="stage-item">
+          <span class="stage-k">有效深度</span>
+          <span class="stage-v">85% 达标 · 人均 3.2 篇</span>
+        </div>
+        <div class="stage-item">
+          <span class="stage-k">下一步</span>
+          <span class="stage-v">更像用户 · ASR 稳定 · 文字入口</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. Why Now ============ -->
+    <section id="why" class="section section-why reveal">
+      <p class="eyebrow">Why Now</p>
+      <h2 class="section-title">为什么是现在。</h2>
+      <p class="lead lead-narrow">
+        第三人称内容无限廉价；不可批量生成、不可转让的，是第一人称经验。
+      </p>
+
+      <div class="trio">
+        <div class="trio-col">
+          <span class="trio-idx">01</span>
+          <h3>用户侧</h3>
+          <p>有表达欲，却抗拒动笔——面对空白页会卡住。</p>
+        </div>
+        <div class="trio-col">
+          <span class="trio-idx">02</span>
+          <h3>市场侧</h3>
+          <p>AI 让总结与文案同质化，真实感受反而更稀缺。</p>
+        </div>
+        <div class="trio-col">
+          <span class="trio-idx">03</span>
+          <h3>能力侧</h3>
+          <p>语音是最低摩擦入口，日记形态的模型成本已可负担。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. Product · 交互式演示（视觉主秀 2） ============ -->
+    <section id="product" class="section section-product reveal">
+      <p class="eyebrow">Product</p>
+      <h2 class="section-title">把经验，变成可积累的记忆。</h2>
+      <p class="lead lead-narrow">
+        核心动词不是「写」，而是<strong>捕获 → 命名 → 沉淀</strong>。
+      </p>
+
+      <div class="demo" id="demo">
+        <!-- 左：步骤控制 -->
+        <ol class="demo-steps" role="tablist" aria-label="产品流程演示">
+          <li role="presentation">
+            <button class="demo-step is-active" role="tab" aria-selected="true" data-scr="capture">
+              <span class="demo-step-num">01</span>
+              <span class="demo-step-body">
+                <strong>倾诉 · Capture</strong>
+                <em>长按说话，实时转写。</em>
+              </span>
+              <span class="demo-step-bar" aria-hidden="true"><i></i></span>
+            </button>
+          </li>
+          <li role="presentation">
+            <button class="demo-step" role="tab" aria-selected="false" data-scr="cocreate">
+              <span class="demo-step-num">02</span>
+              <span class="demo-step-body">
+                <strong>随记 · Co-create</strong>
+                <em>顺着原话追问，写成可改的日记稿。</em>
+              </span>
+              <span class="demo-step-bar" aria-hidden="true"><i></i></span>
+            </button>
+          </li>
+          <li role="presentation">
+            <button class="demo-step" role="tab" aria-selected="false" data-scr="closure">
+              <span class="demo-step-num">03</span>
+              <span class="demo-step-body">
+                <strong>洞察 · Closure</strong>
+                <em>保存即收束：洞察 + 情绪卡。</em>
+              </span>
+              <span class="demo-step-bar" aria-hidden="true"><i></i></span>
+            </button>
+          </li>
+          <li role="presentation">
+            <button class="demo-step" role="tab" aria-selected="false" data-scr="memory">
+              <span class="demo-step-num">04</span>
+              <span class="demo-step-body">
+                <strong>记库 · Memory</strong>
+                <em>按主题、心情回看与检索。</em>
+              </span>
+              <span class="demo-step-bar" aria-hidden="true"><i></i></span>
+            </button>
+          </li>
+        </ol>
+
+        <!-- 右：手机演示（纯 CSS/SVG 绘制，无外部素材） -->
+        <div class="demo-stage">
+          <div class="phone" aria-live="polite">
+            <div class="phone-frame">
+              <div class="phone-bar" aria-hidden="true">
+                <span class="phone-time">23:41</span>
+                <span class="phone-dots"><i></i><i></i><i></i></span>
+              </div>
+
+              <div class="phone-screens">
+                <!-- 01 倾诉 -->
+                <div class="scr scr--capture is-active" data-scr="capture">
+                  <p class="scr-title">倾诉</p>
+                  <p class="scr-hint">长按说说心里话</p>
+                  <div class="wave" aria-hidden="true">
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                  </div>
+                  <div class="transcript">
+                    <p class="type-line" data-delay="0">今天开会，方案又被否了。</p>
+                    <p class="type-line" data-delay="1">其实我最在意的，不是方案本身……</p>
+                  </div>
+                  <div class="rec-btn" aria-hidden="true">
+                    <span class="rec-ring"></span>
+                    <span class="rec-core"></span>
+                  </div>
+                  <p class="scr-foot">原话逐字保留</p>
+                </div>
+
+                <!-- 02 随记 -->
+                <div class="scr scr--cocreate" data-scr="cocreate">
+                  <p class="scr-title">随记</p>
+                  <div class="chat">
+                    <div class="bub bub--me" data-step="1">
+                      今天开会方案被否了，有点委屈。
+                      <span class="bub-tag">你的原话</span>
+                    </div>
+                    <div class="bub bub--ai" data-step="2">
+                      被否的那一刻，你最在意的是结果，还是「没被听见」？
+                      <span class="bub-tag bub-tag--ai">AI 追问</span>
+                    </div>
+                    <div class="bub bub--me" data-step="3">
+                      是没被听见吧。我准备了两周。
+                    </div>
+                  </div>
+                  <div class="draft draft--text" data-step="4">
+                    <p class="draft-k">今日日记稿 · 可编辑</p>
+                    <p class="draft-line">方案又被否了。委屈，但更清楚：我要的不是赢过谁，是准备两周之后，被认真听完。</p>
+                  </div>
+                  <p class="scr-foot">AI 是共创者，不是代笔</p>
+                </div>
+
+                <!-- 03 洞察 / 情绪卡 -->
+                <div class="scr scr--closure" data-scr="closure">
+                  <p class="scr-title">保存完成</p>
+                  <div class="insight">
+                    <span class="insight-k">今日洞察</span>
+                    <p>你要的不是赢过谁，是被认真听完。</p>
+                  </div>
+                  <div class="ecard">
+                    <div class="ecard-sky" aria-hidden="true"></div>
+                    <p class="ecard-quote">我准备了两周，<br />只为一次被听见。</p>
+                    <div class="ecard-foot">
+                      <span class="ecard-brand">Qualia 颗粒</span>
+                      <span class="ecard-qr" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <p class="scr-foot">可存相册 · 可发朋友圈</p>
+                </div>
+
+                <!-- 04 记库 -->
+                <div class="scr scr--memory" data-scr="memory">
+                  <p class="scr-title">记库</p>
+                  <div class="search" aria-hidden="true">
+                    <span class="search-ico"></span>
+                    <span class="search-ph">被听见</span>
+                  </div>
+                  <div class="chips" aria-hidden="true">
+                    <span>主题</span><span>心情</span><span>时间</span>
+                  </div>
+                  <ul class="vault">
+                    <li><span class="v-date">07 / 21</span><span class="v-title">被否的那一刻</span><span class="v-mood v-mood--a"></span></li>
+                    <li><span class="v-date">07 / 19</span><span class="v-title">和她久违地聊了很久</span><span class="v-mood v-mood--b"></span></li>
+                    <li><span class="v-date">07 / 17</span><span class="v-title">凌晨两点还醒着</span><span class="v-mood v-mood--c"></span></li>
+                    <li><span class="v-date">07 / 15</span><span class="v-title">终于把话说清楚了</span><span class="v-mood v-mood--a"></span></li>
+                  </ul>
+                  <p class="scr-foot">越用越懂你 · 人生白皮书</p>
+                </div>
+              </div>
+
+              <!-- 底部 Tab（几何绘制，无版权 icon） -->
+              <div class="phone-tabs" aria-hidden="true">
+                <span class="ptab is-on" data-tab="capture"><i class="ico ico-mic"></i>倾诉</span>
+                <span class="ptab" data-tab="cocreate"><i class="ico ico-chat"></i>随记</span>
+                <span class="ptab" data-tab="closure"><i class="ico ico-card"></i>洞察</span>
+                <span class="ptab" data-tab="memory"><i class="ico ico-book"></i>记库</span>
+              </div>
+            </div>
+            <div class="phone-shadow" aria-hidden="true"></div>
+          </div>
+
+          <p class="demo-note">
+            按真机复刻，可点左侧步骤切换。<span class="demo-note-todo">现场走真机。</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- 是 / 不是：压缩成一条 -->
+      <div class="isnot">
+        <div class="isnot-col isnot-col--is">
+          <h3>是</h3>
+          <p>会追问的共创日记 · 叙述权在用户 · 私密沉淀</p>
+        </div>
+        <div class="isnot-col isnot-col--not">
+          <h3>不是</h3>
+          <p>开放式陪聊 · 替你代写的 AI · 打卡工具或内容广场</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. Moat · 竞争定位（视觉主秀 3） ============ -->
+    <section id="moat" class="section section-moat reveal">
+      <p class="eyebrow">Moat</p>
+      <h2 class="section-title">为什么大厂吃不掉。</h2>
+      <p class="lead lead-narrow">
+        先承认：<strong>单点功能一定会被复制</strong>。我们赌的是关系与数据积累。
+      </p>
+
+      <div class="moat-layout">
+        <!-- 定位图 -->
+        <figure class="posmap">
+          <svg viewBox="0 0 560 440" role="img" aria-label="竞争定位图：横轴为输入摩擦，纵轴为沉淀深度，Qualia 位于低摩擦且第一人称沉淀的右上空白象限">
+            <defs>
+              <linearGradient id="qGlow" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#c4a574" />
+                <stop offset="100%" stop-color="#8b5cf6" />
+              </linearGradient>
+              <radialGradient id="qHalo">
+                <stop offset="0%" stop-color="rgba(196,165,116,0.45)" />
+                <stop offset="100%" stop-color="rgba(196,165,116,0)" />
+              </radialGradient>
+            </defs>
+
+            <!-- 空白象限高亮 -->
+            <rect class="pm-quad" x="290" y="60" width="230" height="150" rx="10" />
+            <text class="pm-quad-label" x="405" y="88">空白象限</text>
+
+            <!-- 轴 -->
+            <line class="pm-axis" x1="60" y1="380" x2="530" y2="380" />
+            <line class="pm-axis" x1="60" y1="380" x2="60" y2="50" />
+            <text class="pm-axis-t" x="530" y="405" text-anchor="end">输入摩擦低 →</text>
+            <text class="pm-axis-t pm-axis-t--y" x="52" y="52" text-anchor="end" transform="rotate(-90 52 52)">第一人称沉淀深 →</text>
+
+            <!-- 竞品点 -->
+            <g class="pm-dot" style="--d:0.05s">
+              <circle cx="140" cy="150" r="7" />
+              <text x="156" y="146">手写日记 App</text>
+              <text class="pm-sub" x="156" y="164">Flomo / Day One / 备忘录</text>
+            </g>
+            <g class="pm-dot" style="--d:0.15s">
+              <circle cx="205" cy="235" r="7" />
+              <text x="221" y="231">系统日记</text>
+              <text class="pm-sub" x="221" y="249">Apple Journal 类 · 无追问</text>
+            </g>
+            <g class="pm-dot" style="--d:0.25s">
+              <circle cx="380" cy="330" r="7" />
+              <text x="396" y="326">语音转写工具</text>
+              <text class="pm-sub" x="396" y="344">低摩擦，无结构无沉淀</text>
+            </g>
+            <g class="pm-dot" style="--d:0.35s">
+              <circle cx="270" cy="345" r="7" />
+              <text x="286" y="341">AI 陪聊</text>
+              <text class="pm-sub" x="286" y="359">Replika 类 · 关系替代</text>
+            </g>
+            <g class="pm-dot" style="--d:0.45s">
+              <circle cx="450" cy="300" r="7" />
+              <text class="pm-r" x="434" y="296" text-anchor="end">通用 AI 代写</text>
+              <text class="pm-sub pm-r" x="434" y="314" text-anchor="end">ChatGPT / 豆包 · 第三人称</text>
+            </g>
+
+            <!-- Qualia -->
+            <g class="pm-me">
+              <circle class="pm-halo" cx="440" cy="130" r="52" fill="url(#qHalo)" />
+              <circle class="pm-me-core" cx="440" cy="130" r="12" fill="url(#qGlow)" />
+              <text class="pm-me-t" x="440" y="96" text-anchor="middle">Qualia 颗粒</text>
+              <text class="pm-sub" x="440" y="176" text-anchor="middle">语音 + 追问成篇 + 记库沉淀</text>
+            </g>
+          </svg>
+          <figcaption>点位为定性判断，非量化评分。</figcaption>
+        </figure>
+
+        <!-- 壁垒四层 -->
+        <ol class="moat-stack">
+          <li class="moat-l" data-tier="1">
+            <span class="moat-tier">Layer 1 · 已在运行</span>
+            <h3>叙述权信任</h3>
+            <p>原话可见、AI 稿可编辑、追问锚定原话。</p>
+          </li>
+          <li class="moat-l" data-tier="2">
+            <span class="moat-tier">Layer 2 · 随使用增厚</span>
+            <h3>真实数据密度</h3>
+            <p>一条日记 = 一颗颗粒；第一人称语料买不到、爬不到。</p>
+          </li>
+          <li class="moat-l" data-tier="3">
+            <span class="moat-tier">Layer 3 · Phase 2 释放</span>
+            <h3>关系链不可迁移</h3>
+            <p>密度到临界后按「数字自我」相似度分发。<span class="hyp">假设 · 未验证</span></p>
+          </li>
+          <li class="moat-l" data-tier="4">
+            <span class="moat-tier">Layer 4 · 时间窗</span>
+            <h3>大厂的注意力盲区</h3>
+            <p>等它认真在意时，密度与关系链已不可平移。</p>
+          </li>
+        </ol>
+      </div>
+
+      <details class="fold">
+        <summary>四层壁垒的完整论证</summary>
+        <div class="fold-body">
+          <ul class="fold-list">
+            <li><strong>Layer 1</strong>叙述权是伦理设计，不是功能开关。大厂通用助手默认「替你说」，改不动这个默认值。</li>
+            <li><strong>Layer 2</strong>第一人称语料是用户自己长出来的，流量买不到——大厂无法用投放强行复制。</li>
+            <li><strong>Layer 3</strong>网络效应只在密度临界后出现，且随记忆深度自我强化。</li>
+            <li><strong>Layer 4</strong>大厂当下不会认真在意「一个日记产品」怎么发展；我们要的就是这段窗口。</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+
+    <!-- ============ 5. Evidence · 种子内测真实读数（带分母） ============ -->
+    <section id="proof" class="section section-proof reveal">
+      <p class="eyebrow">Evidence · Seed Round #1</p>
+      <h2 class="section-title">方向成立。我们正在放大火苗。</h2>
+      <p class="lead lead-narrow">
+        2026-07-14 ~ 07-28 收口。结论：<strong>中信号可救</strong>——即时层有清晰 Wow，D7 落在 20–40% 基线带。
+      </p>
+
+      <div class="cohort-note">
+        <span class="cohort-tag">口径</span>
+        <p>分析分母 = <strong>有效交卷 20 人</strong>（种子期有日记约 30 人）。所有数字必带分母。</p>
+      </div>
+
+      <!-- 招牌数字：一眼扫读的四格 -->
+      <div class="hero-metrics">
+        <div class="hm hm--hero">
+          <span class="hm-v" data-count="50" data-suffix="%">0%</span>
+          <span class="hm-l">D1 行为留存</span>
+          <span class="hm-b">10 / 20</span>
+        </div>
+        <div class="hm hm--hero">
+          <span class="hm-v" data-count="30" data-suffix="%">0%</span>
+          <span class="hm-l">D7 · 生死线</span>
+          <span class="hm-b">6 / 20 · 中信号带</span>
+        </div>
+        <div class="hm">
+          <span class="hm-v" data-count="85" data-suffix="%">0%</span>
+          <span class="hm-l">有效体验深度</span>
+          <span class="hm-b">17 / 20 行为达标</span>
+        </div>
+        <div class="hm">
+          <span class="hm-v">3.2</span>
+          <span class="hm-l">人均日记篇数</span>
+          <span class="hm-b">交卷人 · 种子期</span>
+        </div>
+      </div>
+
+      <!-- 主视觉：D7 判定尺（漏斗改为折叠） -->
+      <div class="instrument instrument--compact">
+        <figure class="gauge">
+          <figcaption>D7 判定尺 · 本轮读数 30%</figcaption>
+          <div class="gauge-bar">
+            <span class="gz gz--kill">&lt;10%<em>证伪</em></span>
+            <span class="gz gz--watch">10–20%<em>待观察</em></span>
+            <span class="gz gz--base is-hit">20–40%<em>中信号 · 我们在这</em></span>
+            <span class="gz gz--strong">&gt;40%<em>强信号</em></span>
+            <span class="gauge-needle gauge-needle--at30" aria-hidden="true"><i>D7 = 30%</i></span>
+          </div>
+          <ul class="gauge-notes gauge-notes--tight">
+            <li><span>读法</span>方向大致对，漏了东西——先迭代再测。</li>
+            <li><span>并行</span>7 天活跃 ≥3 天 <strong>9/20（45%）</strong>。</li>
+            <li><span>下一目标</span>D7 ≥40%。</li>
+          </ul>
+        </figure>
+      </div>
+
+      <details class="fold">
+        <summary>分析口径与留存漏斗</summary>
+        <div class="fold-body">
+          <p class="fold-p">
+            分母取有效体验队列：交卷且可映射的 20 位唯一 tester。「浅尝辄止」（日记 &lt;2 篇或不达行为门槛）不计入深度指标；
+            行为达标为 <strong>capture ≥2 且 edit ≥1</strong>，对齐《种子内测执行案》。
+          </p>
+          <figure class="funnel">
+            <svg viewBox="0 0 420 280" role="img" aria-label="留存漏斗：有日记30、有效交卷20、有效体验17、D1 10、D7 6">
+              <g class="fn-row" style="--d:0s">
+                <rect x="10" y="8" width="400" height="44" rx="6" />
+                <text class="fn-k" x="26" y="28">种子期有日记</text>
+                <text class="fn-v" x="394" y="28" text-anchor="end">30</text>
+                <text class="fn-b" x="26" y="44">openid · 留下条目的下限</text>
+              </g>
+              <g class="fn-row" style="--d:0.1s">
+                <rect x="36" y="62" width="348" height="44" rx="6" />
+                <text class="fn-k" x="52" y="82">有效交卷</text>
+                <text class="fn-v" x="368" y="82" text-anchor="end">20</text>
+                <text class="fn-b" x="52" y="98">唯一编号 · 分析主分母</text>
+              </g>
+              <g class="fn-row fn-row--good" style="--d:0.2s">
+                <rect x="62" y="116" width="296" height="44" rx="6" />
+                <text class="fn-k" x="78" y="136">有效体验深度</text>
+                <text class="fn-v" x="342" y="136" text-anchor="end">85%</text>
+                <text class="fn-b" x="78" y="152">17/20 · ≥2 篇 + 编辑 ≥1</text>
+              </g>
+              <g class="fn-row fn-row--good" style="--d:0.3s">
+                <rect x="96" y="170" width="228" height="44" rx="6" />
+                <text class="fn-k" x="112" y="190">D1 次日回访</text>
+                <text class="fn-v" x="308" y="190" text-anchor="end">50%</text>
+                <text class="fn-b" x="112" y="206">10/20 · 高于参考线</text>
+              </g>
+              <g class="fn-row fn-row--key" style="--d:0.4s">
+                <rect x="128" y="224" width="164" height="48" rx="6" />
+                <text class="fn-k" x="144" y="246">D7 生死线</text>
+                <text class="fn-v" x="276" y="246" text-anchor="end">30%</text>
+                <text class="fn-b" x="144" y="262">6/20 · 中信号成立</text>
+              </g>
+            </svg>
+          </figure>
+        </div>
+      </details>
+
+      <!-- 优势放大：每格只留两条 -->
+      <div class="strength-grid">
+        <div class="sg sg--wow">
+          <span class="sg-k">即时层 · 火苗已着</span>
+          <h3>能接住「说出来并生成一篇」</h3>
+          <ul>
+            <li><strong>激活 20/20（100%）</strong>——人人完成首条保存</li>
+            <li><strong>追问是高光</strong>——唯一「非常失望」用户点名追问</li>
+          </ul>
+        </div>
+        <div class="sg">
+          <span class="sg-k">相对最强分</span>
+          <h3>存得住、找得到</h3>
+          <ul>
+            <li><strong>记库检索 5.95 / 7</strong>——七题里最高</li>
+            <li><strong>白皮书意愿 17/20（85%）</strong>——想看情绪轨迹</li>
+          </ul>
+        </div>
+        <div class="sg">
+          <span class="sg-k">需求信号</span>
+          <h3>80% 表达「会舍不得」</h3>
+          <ul>
+            <li>Sean Ellis：非常失望 1/20 + 有些失望 15/20</li>
+            <li>价值已被感知，尚未到不可替代</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Voices：默认两条英雄引用 -->
+      <div class="voices voices--compact">
+        <p class="voices-k">种子用户原话（脱敏）</p>
+        <div class="voices-featured">
+          <figure class="vq vq--hero">
+            <blockquote>它直接说出来我心里的话。</blockquote>
+            <figcaption>群聊 · 「好用，太好用了，期待正式上线」</figcaption>
+          </figure>
+          <figure class="vq vq--hero">
+            <blockquote>说比写容易坚持……说更偏向意识流动，保留下来一些看似无关紧要的细节。</blockquote>
+            <figcaption>群聊 · 用户侧对「语音原则」的最佳表述</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <details class="fold">
+        <summary>更多原话与读数</summary>
+        <div class="fold-body">
+          <div class="voices-row">
+            <figure class="vq">
+              <blockquote>当 Qualia 追问的那一刻，我特别惊喜……如果硬要说一个，是追问。</blockquote>
+              <figcaption>问卷 · 本轮唯一 PMF「非常失望」</figcaption>
+            </figure>
+            <figure class="vq">
+              <blockquote>开口讲就行，把乱七八糟的呕吐之言整理成有逻辑的内容。</blockquote>
+              <figcaption>问卷 · 即时层完成感</figcaption>
+            </figure>
+            <figure class="vq">
+              <blockquote>这种记录方式真的很好哎！除了语音录入的问题，接下来的都很流畅。</blockquote>
+              <figcaption>私聊 · 价值在、交付可修</figcaption>
+            </figure>
+            <figure class="vq vq--share">
+              <blockquote>今日文案来自 Qualia（正在当内测成员）→ 了解页自然外溢</blockquote>
+              <figcaption>朋友圈背书 · 成稿「够发出去」</figcaption>
+            </figure>
+          </div>
+          <ul class="fold-list fold-list--data">
+            <li><strong>工程可靠性</strong>ASR 首录 96/96（100%）· 成稿 93/96（96.9%）</li>
+            <li><strong>NPS 均值 7.1</strong>两极分化：爱的很爱，嫌的病灶明确可修</li>
+            <li><strong>回访主因</strong>「想继续表达」；7 天活跃 ≥3 天为 9/20</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- 迭代闭环 -->
+      <div class="loop loop--tight">
+        <div class="loop-head">
+          <h3>听到了什么 → 下一轮锁什么</h3>
+        </div>
+        <ol class="loop-steps">
+          <li>
+            <span class="loop-n">01</span>
+            <h4>让成稿更像用户</h4>
+            <p>像我感 4.3/7，作文腔抵消多巴胺。</p>
+          </li>
+          <li>
+            <span class="loop-n">02</span>
+            <h4>二次 ASR 稳定</h4>
+            <p>首录准、续聊挂，多用户同构。</p>
+          </li>
+          <li>
+            <span class="loop-n">03</span>
+            <h4>文字降级入口</h4>
+            <p>≥7 人撞上「家里人多不便开口」。</p>
+          </li>
+        </ol>
+        <details class="fold fold--inner">
+          <summary>改法与第二轮观测口径</summary>
+          <div class="fold-body">
+            <ul class="fold-list">
+              <li><strong>改法</strong>默认克制纪实 + 可选风格；会话回收 + 鸿蒙矩阵必测 + 录制态可见；语音主路径保留，补文字降级。</li>
+              <li><strong>复测盯</strong>像我感评分、二次补充成功率、保存 ≥95%、文字入口占比、追问轮次、delightSource ≠ none；样本 15–20 人。</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+
+      <p class="proof-note">
+        数据源：beta_feedback（21）· entries（139）· events（4467）+ 私聊与群聊转写。小样本代表方向，不等于 PMF 已验证。
+      </p>
+    </section>
+
+    <!-- ============ 6. Market + Business ============ -->
+    <section id="market" class="section section-market reveal">
+      <p class="eyebrow">Market &amp; Model</p>
+      <h2 class="section-title">从睡前三分钟，<br />长到「数字自我」。</h2>
+      <p class="lead lead-narrow">
+        切入极窄，通道很长。每一层由上一层的<strong>记忆密度</strong>解锁。
+      </p>
+
+      <!-- 三层扩张环 -->
+      <div class="mkt-layout">
+        <figure class="rings">
+          <svg viewBox="0 0 340 340" role="img" aria-label="三层市场扩张示意：切入层为睡前日记，扩张层为心理基建与记忆 OS，远期为数字自我与数字遗产">
+            <defs>
+              <radialGradient id="rgFill1">
+                <stop offset="0%" stop-color="rgba(196,165,116,0.34)" />
+                <stop offset="100%" stop-color="rgba(196,165,116,0.04)" />
+              </radialGradient>
+              <radialGradient id="rgFill2">
+                <stop offset="55%" stop-color="rgba(196,165,116,0)" />
+                <stop offset="100%" stop-color="rgba(196,165,116,0.09)" />
+              </radialGradient>
+              <radialGradient id="rgFill3">
+                <stop offset="60%" stop-color="rgba(139,92,246,0)" />
+                <stop offset="100%" stop-color="rgba(139,92,246,0.13)" />
+              </radialGradient>
+            </defs>
+            <circle class="rg-fill rg-fill--3" cx="170" cy="170" r="150" fill="url(#rgFill3)" />
+            <circle class="rg-fill rg-fill--2" cx="170" cy="170" r="103" fill="url(#rgFill2)" />
+            <circle class="rg-fill rg-fill--1" cx="170" cy="170" r="56" fill="url(#rgFill1)" />
+            <circle class="rg rg--3" cx="170" cy="170" r="150" />
+            <circle class="rg rg--2" cx="170" cy="170" r="103" />
+            <circle class="rg rg--1" cx="170" cy="170" r="56" />
+            <circle class="rg-core" cx="170" cy="170" r="7" />
+            <text class="rg-t rg-t--1" x="170" y="152" text-anchor="middle">切入</text>
+            <text class="rg-t rg-t--2" x="170" y="102" text-anchor="middle">扩张</text>
+            <text class="rg-t rg-t--3" x="170" y="48" text-anchor="middle">远期</text>
+          </svg>
+        </figure>
+
+        <ol class="mkt-layers">
+          <li>
+            <span class="mkt-k">切入层 · 现在</span>
+            <h3>睡前日记 / 情绪出口</h3>
+            <p>Freemium 先不收钱，只换留存。</p>
+          </li>
+          <li>
+            <span class="mkt-k">扩张层 · PMF 之后</span>
+            <h3>心理基建 + 记忆 OS</h3>
+            <p>人格图谱、情绪周期、年度报告。<span class="hyp">假设 · 未验证</span></p>
+          </li>
+          <li>
+            <span class="mkt-k">远期 · 3 年+</span>
+            <h3>数字自我 / 数字遗产</h3>
+            <p>记忆资产层与 API of Self。<span class="hyp">远期愿景</span></p>
+          </li>
+        </ol>
+      </div>
+
+      <!-- 商业模式 + 单位经济 -->
+      <div class="biz biz--compact">
+        <div class="biz-col">
+          <h3>收入假设</h3>
+          <p class="biz-lead">Freemium 做大 DAU；高级心理基建<strong>订阅 $9–15 / 月</strong>。</p>
+          <p class="biz-flag"><span class="hyp">定价为假设，待 PMF 后验证</span></p>
+        </div>
+        <div class="biz-col biz-col--cost">
+          <h3>模型成本：结构性优势</h3>
+          <p class="biz-lead">
+            实测单篇约 <strong>¥0.03</strong>；日更用户月成本 &lt; <strong>¥1</strong>，约订阅额的 <strong>1%</strong> 量级。
+          </p>
+        </div>
+      </div>
+
+      <details class="fold">
+        <summary>变现路径与成本实测明细</summary>
+        <div class="fold-body">
+          <ul class="fold-list">
+            <li><strong>中期</strong>年度人生报告 $9–49 / 次；意图原生广告；数字自我代理电商</li>
+            <li><strong>长期</strong>数字遗产 / 数字孪生托管费；平台 Take Rate</li>
+            <li><strong>为何低</strong>日记不是开放问答，输出均值约 200 tokens / 次调用</li>
+            <li><strong>实测</strong>完整旅程 3–4 次调用，单次均价约 ¥0.008；期内总价约 ¥1.8（2026-07-19 ~ 07-26，SiliconFlow / DeepSeek）</li>
+            <li><strong>含义</strong>模型成本不是瓶颈，毛利由产品价值与留存决定</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+
+    <!-- ============ 7. Team ============ -->
+    <section id="team" class="section section-team reveal">
+      <p class="eyebrow">Team</p>
+      <h2 class="section-title">为什么是我。</h2>
+
+      <div class="founder">
+        <div class="founder-id">
+          <img
+            class="founder-photo"
+            src="assets/founder-wangwei.jpg"
+            width="240"
+            height="360"
+            alt="王炜 · Qualia 创始人"
+          />
+          <div class="founder-meta">
+            <h3>王炜 <span class="founder-en">Adrian Wang</span></h3>
+            <p class="founder-role">创始人 / 产品设计&amp;研发 · 100% 投入</p>
+            <ul class="founder-facts">
+              <li>复旦 <strong>科技哲学（AI 伦理）博士</strong>：LLM 道德能力与 RLHF</li>
+              <li>心理学本科 + 哲学硕博 · 十年人文 toC</li>
+              <li>创办「思庐哲学」：<strong data-count="60" data-suffix="万+">0</strong> 用户</li>
+              <li>曾主导下沉市场连锁品牌的 SOP 与商业计划</li>
+            </ul>
+            <p class="founder-links">
+              <a class="name-link" href="founder.html">创始人主页 · 第一人称 →</a>
+              <a
+                class="name-link"
+                href="https://mp.weixin.qq.com/s/4z_XgJqESslQ1WuB7xbdQQ"
+                target="_blank"
+                rel="noopener noreferrer"
+              >复旦大学哲学学院采访 ↗</a>
+            </p>
+          </div>
+        </div>
+
+        <ul class="why-me">
+          <li>
+            <strong>懂 AI 的边界</strong>
+            <span>做 RLHF 研究的人，才会把「AI 不替用户说话」写成产品铁律。</span>
+          </li>
+          <li>
+            <strong>懂人为何说不出口</strong>
+            <span>十年人文 toC：人缺的不是道理，是把经验说清楚的工具。</span>
+          </li>
+          <li>
+            <strong>能把哲学落成产品</strong>
+            <span>把说不出口的东西重构成可执行结构；MVP 独立跑通。</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 思庐生态背书：默认 1 张代表作 -->
+      <div class="silu-proof silu-proof--slim">
+        <div class="silu-proof-head">
+          <p class="eyebrow">Track Record · 思庐</p>
+          <h3>同一志业的第一次产品化</h3>
+          <p>十年哲学内容与教育品牌——用户心智、内容产能、媒体认可，是 Qualia 的前置训练。</p>
+        </div>
+        <div class="silu-shots silu-shots--one">
+          <figure class="silu-shot">
+            <img src="assets/silu-philosophy.png" width="794" height="264" alt="微信公众号：思庐哲学 —— 更多思想，更好生活" loading="lazy" />
+            <figcaption>思庐哲学 · 大众哲学生活号 · 20w+ 垂直订阅者</figcaption>
+          </figure>
+        </div>
+        <details class="fold fold--inner">
+          <summary>更多背书</summary>
+          <div class="fold-body">
+            <div class="silu-shots silu-shots--pair">
+              <figure class="silu-shot">
+                <img src="assets/silu-kaoyan.png" width="794" height="330" alt="微信公众号：思庐哲学考研 —— 国内哲学教育领航者" loading="lazy" />
+                <figcaption>思庐哲学考研 · 4336 篇原创</figcaption>
+              </figure>
+              <figure class="silu-shot">
+                <img src="assets/philontier.png" width="774" height="280" alt="微信公众号：哲学前沿 philontier —— Philosophy for AI" loading="lazy" />
+                <figcaption>哲学前沿 philontier · Philosophy × AI</figcaption>
+              </figure>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- 正面处理 solo 风险 -->
+      <div class="risk">
+        <h3><span class="risk-ico" aria-hidden="true"></span>Solo founder 风险，以及我怎么补</h3>
+        <div class="risk-grid">
+          <div>
+            <span class="risk-k">风险</span>
+            <p>产品、Prompt、工程、增长集中在一人。</p>
+          </div>
+          <div>
+            <span class="risk-k">已做</span>
+            <p>旧业务已托管，100% 投入；股权干净：创始人 85% + <strong>15% 期权池</strong>。</p>
+          </div>
+          <div>
+            <span class="risk-k">在做</span>
+            <p>本轮首要用途是<strong>首招 1 名工程师</strong>（3 个月内）。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. The Ask + Roadmap ============ -->
+    <section id="ask" class="section section-ask reveal">
+      <p class="eyebrow">The Ask</p>
+      <h2 class="section-title">这一轮，买什么。</h2>
+      <p class="lead lead-narrow">
+        不融愿景，融把中信号放大成强信号的时间：<strong>让成稿更像用户 + ASR 稳定 + 文字入口</strong>的完整闭环与复测。
+      </p>
+
+      <div class="ask-grid">
+        <div class="ask-card ask-card--main">
+          <span class="ask-k">融资额</span>
+          <span class="ask-v">¥200–300 万</span>
+          <span class="ask-b">种子轮 · 首次对外融资</span>
+        </div>
+        <div class="ask-card">
+          <span class="ask-k">出让比例</span>
+          <span class="ask-v">5–10%</span>
+          <span class="ask-b">创始人 85% + 期权池 15%</span>
+        </div>
+        <div class="ask-card">
+          <span class="ask-k">跑道</span>
+          <span class="ask-v">约 18 个月</span>
+          <span class="ask-b">覆盖至 D7≥40% 复测</span>
+        </div>
+        <div class="ask-card">
+          <span class="ask-k">形式</span>
+          <span class="ask-v">股权 / SAFE</span>
+          <span class="ask-b">可谈；无既往股权融资</span>
+        </div>
+      </div>
+
+      <div class="use-of-funds">
+        <h3>资金用途</h3>
+        <ul class="uof">
+          <li><span class="uof-bar" style="--w:45%"></span><span class="uof-k">首招工程师（解 solo 单点）</span><span class="uof-v">45%</span></li>
+          <li><span class="uof-bar" style="--w:25%"></span><span class="uof-k">模型与云成本</span><span class="uof-v">25%</span></li>
+          <li><span class="uof-bar" style="--w:20%"></span><span class="uof-k">多轮 ICP 内测与用户研究</span><span class="uof-v">20%</span></li>
+          <li><span class="uof-bar" style="--w:10%"></span><span class="uof-k">合规、设计与其他</span><span class="uof-v">10%</span></li>
+        </ul>
+        <p class="uof-note">人力为主（约 18 个月薪资带宽）；比例可随条款微调。</p>
+      </div>
+
+      <!-- 递进战略时间线 -->
+      <div class="road">
+        <h3 class="road-title">递进战略：先私密攒密度，再释放网络效应</h3>
+        <p class="road-sub">「无 feed」与「未来的经验广场」不是矛盾，而是<strong>顺序</strong>。</p>
+        <div class="road-track">
+          <div class="road-line" aria-hidden="true"><i></i></div>
+          <ol class="road-nodes">
+            <li class="rn rn--now">
+              <span class="rn-dot" aria-hidden="true"></span>
+              <span class="rn-phase">Phase 1 · 现在</span>
+              <h4>跨域投射器</h4>
+              <p>情绪卡外溢朋友圈 / 小红书，把主流平台变成拉新池。<strong>坚持无 feed。</strong></p>
+              <span class="rn-gate">解锁：D7 ≥40%</span>
+            </li>
+            <li class="rn">
+              <span class="rn-dot" aria-hidden="true"></span>
+              <span class="rn-phase">Phase 2 · 中期</span>
+              <h4>真实经验广场</h4>
+              <p>按「数字自我」相似度分发的去面具生态。<span class="hyp">假设 · 未验证</span></p>
+              <span class="rn-gate">解锁：数据密度临界</span>
+            </li>
+            <li class="rn">
+              <span class="rn-dot" aria-hidden="true"></span>
+              <span class="rn-phase">Phase 3 · 长期</span>
+              <h4>自我基础设施</h4>
+              <p>跨设备记忆资产层与 API of Self。<span class="hyp">远期愿景</span></p>
+              <span class="rn-gate">解锁：关系链成形</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. Contact ============ -->
+    <section id="contact" class="section section-contact reveal">
+      <p class="cta-brand">Qualia 颗粒</p>
+      <h2 class="cta-title">用一句话，接住这一天。</h2>
+      <p class="cta-sub">可现场演示真机 Demo，路演材料随时同步。</p>
+
+      <div class="contact-cards">
+        <div class="cc">
+          <span class="cc-k">邮件</span>
+          <a class="cc-v cc-mail" href="mailto:weiwang@siluphil.cn?subject=Qualia%20颗粒%20·%20交流">weiwang@siluphil.cn</a>
+        </div>
+        <div class="cc cc--qr">
+          <span class="cc-k">微信 · 说怿</span>
+          <img
+            class="cc-qr-img"
+            src="assets/founder-wechat-qr.png"
+            width="148"
+            height="148"
+            alt="扫码添加创始人微信（说怿）"
+          />
+        </div>
+        <div class="cc">
+          <span class="cc-k">产品体验</span>
+          <span class="cc-v">微信搜索小程序<strong>「Qualia 颗粒」</strong></span>
+          <span class="cc-b">可预约 Demo</span>
+        </div>
+      </div>
+
+      <p class="contact-links">
+        <a href="index.html">← 面向用户的产品介绍</a>
+      </p>
+      <p class="contact-disclaimer">
+        融资 / 比赛沟通材料，未公开发布（<code>noindex</code>）。数字来自 2026-07-14 ~ 07-28 种子内测，分母为有效交卷 20 人。请勿转发至公开渠道。
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="footer-brand">Qualia 颗粒</span>
+    <span class="footer-meta">Personal Memory OS · Investor Brief · 内部材料，请勿外传</span>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="investors.js"></script>
+</body>
+</html>

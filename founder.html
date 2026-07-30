@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="王炜 Adrian Wang｜复旦大学科技哲学（AI 伦理）博士，Qualia 颗粒创始人。十二年，用心理学、哲学、机器、身体与产品，问同一个问题：我怎么知道，你也有感受？" />
+  <meta name="author" content="王炜 Adrian Wang" />
+  <meta property="og:title" content="王炜 · 第一人称" />
+  <meta property="og:description" content="他心问题的研究者，第一人称的建造者。" />
+  <meta property="og:type" content="profile" />
+  <meta name="theme-color" content="#060508" />
+  <title>王炜 Adrian Wang · 第一人称</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23060508'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23c4a574'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Serif+SC:wght@300;400;500;600&family=Noto+Sans+SC:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <!-- 只有 JS 可用时才允许「先隐藏、后揭示」；否则内容必须直接可读 -->
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="founder.css" />
+</head>
+<body data-variant="warm">
+  <!-- 氛围层 -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="spotlight" aria-hidden="true"></div>
+  <div class="scroll-rail" aria-hidden="true"><span class="scroll-rail-fill"></span></div>
+
+  <a class="skip" href="#act-one">跳到正文</a>
+
+  <header class="nav" id="nav">
+    <a class="nav-brand" href="#top">
+      <span class="nav-brand-cn">王炜</span>
+      <span class="nav-brand-en">Adrian Wang</span>
+    </a>
+    <nav class="nav-links" aria-label="页面导航">
+      <a href="#question">问题</a>
+      <a href="#languages">五种语言</a>
+      <a href="#works">作品</a>
+      <a href="#credo">信念</a>
+      <a href="#now">现在</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ══════════ 0. HERO ══════════ -->
+    <section class="hero" aria-label="开场">
+      <canvas class="hero-field" id="qualiaField" aria-hidden="true"></canvas>
+
+      <div class="hero-portrait" aria-hidden="true">
+        <img src="assets/founder-wangwei.jpg" width="1600" height="1978" alt="" loading="eager" />
+        <div class="hero-portrait-veil"></div>
+      </div>
+
+      <div class="hero-inner">
+        <p class="hero-eyebrow" data-blur>
+          <span>哲学学者</span><i>·</i><span>创业者</span><i>·</i><span>陈式太极拳第二十一代传人</span>
+        </p>
+
+        <h1 class="hero-name">
+          <span class="hero-name-cn" data-split data-magnetic>王炜</span>
+          <span class="hero-name-en" data-blur data-delay="500">Adrian&nbsp;Wang</span>
+        </h1>
+
+        <p class="hero-role" data-blur data-delay="700">
+          复旦大学 科技哲学（AI 伦理）博士　·　<span class="amber">Qualia 颗粒</span> 创始人　·　逻格思科技 CEO
+        </p>
+
+        <p class="hero-thesis" data-blur data-delay="900">
+          十二年，我用五种语言<br />问同一个问题。
+        </p>
+
+        <p class="hero-now" data-blur data-delay="1150">
+          <span class="hero-now-dot" aria-hidden="true"></span>
+          现在 · 上海 · Qualia 颗粒种子内测中
+        </p>
+      </div>
+
+      <div class="hero-foot">
+        <span class="hero-scroll" aria-hidden="true"><i></i>向下</span>
+        <span class="hero-loc">Shanghai　·　31°14′N 121°28′E</span>
+      </div>
+    </section>
+
+    <!-- ══════════ 1. 那个问题 ══════════ -->
+    <section id="question" class="act act-question" aria-labelledby="question-h">
+      <div class="q-stage">
+        <p class="eyebrow" data-reveal>序　The Question</p>
+
+        <h2 class="q-line" id="question-h">
+          <span data-split>我怎么知道，</span>
+          <span data-split data-delay="260">你也有感受？</span>
+        </h2>
+
+        <div class="q-body">
+          <p data-reveal>
+            你无法钻进另一个人的脑袋。你看得见他皱眉、听得见他叹气，
+            但你永远无法<em>直接经验</em>他的疼。
+          </p>
+          <p data-reveal>
+            哲学把这道裂缝叫做<strong>「他心问题」</strong>（The Problem of Other Minds）。
+            它听起来像个学院里的玩具，可它其实是所有共情、所有信任、
+            以及今天所有「AI 是否理解人类」的争论的源头。
+          </p>
+          <p data-reveal>
+            2013 年，我开始追这个问题。
+            我先用心理学问了一遍，再用哲学问了一遍，然后用机器问，用身体问——
+            最后，我决定把它做成一个产品。
+          </p>
+        </div>
+
+        <p class="q-tick" data-reveal>五种语言，一个问题。</p>
+      </div>
+    </section>
+
+    <!-- ══════════ 2. 五种语言 ══════════ -->
+    <section id="languages" class="act act-languages" aria-label="五种语言">
+
+      <!-- 粘性索引 -->
+      <div class="lang-index" aria-hidden="true">
+        <div class="lang-index-inner">
+          <span class="lang-index-num" id="langNum">Ⅰ</span>
+          <span class="lang-index-label" id="langLabel">心理学</span>
+          <span class="lang-index-year" id="langYear">2013 — 2017</span>
+        </div>
+      </div>
+
+      <div class="lang-track">
+
+        <!-- Ⅰ 心理学 -->
+        <article class="lang" id="act-one" data-num="Ⅰ" data-label="心理学" data-year="2013 — 2017">
+          <header class="lang-head">
+            <p class="lang-kicker" data-reveal>第一种语言</p>
+            <h3 data-reveal>心理学</h3>
+            <p class="lang-sub" data-reveal>用第三人称的方法，去研究第一人称的东西。</p>
+          </header>
+          <div class="lang-body">
+            <p data-reveal>
+              高中想职业时，我认为将来要做的事应该兼具医生和厨师的性质——<strong>医治愚昧，制造精神食粮</strong>。
+              那时我已经迷上哲学，却读到柏拉图说：人应该先学音乐体育，再学数学天文，久经世事才能学哲学。
+            </p>
+            <p data-reveal>
+              我深以为然。于是本科特意选了作为理科的心理学，把哲学押后到硕博。
+              事实也确实按十七岁那年的计划走完了。
+            </p>
+            <ul class="facts" data-reveal>
+              <li><span>曲阜师范大学</span>心理学 学士</li>
+              <li><span>大二</span>发表第一篇学术论文</li>
+              <li><span>方向</span>理论心理学与心理学史 · 宗教心理学</li>
+              <li><span>底色</span>实验方法、统计、认知神经科学</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Ⅱ 哲学 -->
+        <article class="lang" data-num="Ⅱ" data-label="哲学" data-year="2017 — 2020">
+          <header class="lang-head">
+            <p class="lang-kicker" data-reveal>第二种语言</p>
+            <h3 data-reveal>哲学</h3>
+            <p class="lang-sub" data-reveal>他心不是推论出来的，是直接看见的。</p>
+          </header>
+          <div class="lang-body">
+            <p data-reveal>
+              硕士在华东师大，我第一次系统受了分析哲学的训练，一头扎进心灵哲学。
+              我给他心问题提了一个当代版本的答案，叫<strong>「具身直通论」</strong>：
+              我们不是先看到行为、再推理出心灵——身体本身就是通道。
+            </p>
+            <p data-reveal>
+              这篇文章发在《哲学动态》。硕士论文写的是
+              《具身人工智能何以作为道德主体？》——现在回头看，
+              那已经是在替十年后的自己铺路了。
+            </p>
+            <ul class="facts" data-reveal>
+              <li><span>华东师范大学</span>伦理学 硕士</li>
+              <li><span>研究</span>他心问题 · 4E 具身认知 · 意识问题</li>
+              <li><span>2019</span>研究生国家奖学金 · 特等奖学金</li>
+              <li><span>2020</span>校优秀毕业生 · 优秀毕业论文</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Ⅲ 机器 -->
+        <article class="lang lang--wide" data-num="Ⅲ" data-label="机器" data-year="2021 — 2025">
+          <header class="lang-head">
+            <p class="lang-kicker" data-reveal>第三种语言</p>
+            <h3 data-reveal>机器</h3>
+            <p class="lang-sub" data-reveal>AI 对齐之难，不在于它「不听话」，而在于它「听不懂」。</p>
+          </header>
+          <div class="lang-body">
+            <p data-reveal>
+              博士在复旦，导师王国豫教授，方向是人工智能伦理与价值对齐。
+              博士论文《分布式对齐：桥接 AI 伦理鸿沟》的核心判断是：
+              人类的伦理理论与 AI 的理解系统之间，<strong>缺一套统一的度量衡</strong>。
+              我把这道缺口称为<em>「伦理鸿沟」</em>——狭义的是语义鸿沟的伦理维度，
+              广义的是人机与社会技术系统之间的断层。
+            </p>
+
+            <!-- 与 OpenAI 赛跑 -->
+            <div class="race" data-reveal>
+              <p class="race-title">一场和 OpenAI 的赛跑</p>
+              <ol class="race-line">
+                <li>
+                  <span class="race-when">2022.06</span>
+                  <span class="race-what">距 ChatGPT 发布还有半年。我们给 GPT-2、GPT-3、OPT 做伦理测评，结论是「Big Model, Small Moral」。</span>
+                </li>
+                <li>
+                  <span class="race-when">2022.11.30</span>
+                  <span class="race-what">ChatGPT 发布。团队立刻重测——道德能力大幅提升。原来的结论既不适用，也失去了意义。</span>
+                </li>
+                <li>
+                  <span class="race-when">2023 — 2024</span>
+                  <span class="race-what">于是重写一篇。我们用杜威「冲动—习惯—性格」的道德发展理论，解释预训练与 RLHF 为何能提升 LLM 的道德能力，提出<strong>大语言模型道德生长模型</strong>。</span>
+                </li>
+                <li>
+                  <span class="race-when">2024.12</span>
+                  <span class="race-what">论文发表于 <a class="race-link" href="https://doi.org/10.1007/s10676-024-09818-x" target="_blank" rel="noopener noreferrer"><em>Ethics and Information Technology</em> ↗</a>。审稿人说，把伦理分析与实验结合是一个雄心勃勃的计划，为这一领域立了 high bar。</span>
+                </li>
+              </ol>
+              <p class="race-note">
+                这项研究由复旦哲学学院与计算机学院、同济大学、上海人工智能实验室、中国科学院等团队历时近三年完成。
+                我负责实验设计与主要写作。
+              </p>
+            </div>
+
+            <ul class="facts" data-reveal>
+              <li><span>复旦大学</span>科学技术哲学 博士（博士论文为优秀）</li>
+              <li><span>2024</span>博士研究生国家奖学金（第二次国奖）</li>
+              <li><span>2025</span>上海市优秀毕业生</li>
+              <li><span>身份</span>权威期刊审稿人</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Ⅳ 身体 -->
+        <article class="lang lang--taiji" data-num="Ⅳ" data-label="身体" data-year="十一年">
+          <div class="taiji" aria-hidden="true">
+            <svg viewBox="0 0 200 200" class="taiji-svg">
+              <defs>
+                <clipPath id="tj">
+                  <path d="M100 4a96 96 0 0 1 0 192 48 48 0 0 1 0-96 48 48 0 0 0 0-96z" />
+                </clipPath>
+              </defs>
+              <g class="tj-spin">
+                <circle cx="100" cy="100" r="96" class="tj-ring" />
+                <g clip-path="url(#tj)"><circle cx="100" cy="100" r="96" class="tj-fill" /></g>
+                <circle cx="100" cy="52" r="10" class="tj-dot-a" />
+                <circle cx="100" cy="148" r="10" class="tj-dot-b" />
+              </g>
+            </svg>
+          </div>
+          <header class="lang-head">
+            <p class="lang-kicker" data-reveal>第四种语言</p>
+            <h3 data-reveal>身体</h3>
+            <p class="lang-sub" data-reveal>知，不只在脑子里。</p>
+          </header>
+          <div class="lang-body">
+            <p data-reveal>
+              陈式洪派太极拳<strong>第二十一代传人</strong>，中国武术协会会员，中国武术三段。
+              习练十一年，教龄八年，学生从 5 岁到 70 岁，散在美国、德国、俄罗斯、以色列。
+            </p>
+            <p data-reveal>
+              我曾很慎重地考虑过做一名武术家。
+              关于传统武术，我深知它的诸多好处——我深受其益；
+              <em>它所有的骗术，我亦了然于胸</em>。
+            </p>
+            <p data-reveal>
+              它给我的有两样：一副好底子的身体；以及让智性各维度更平衡、
+              更容易长出新的思维工具。研究具身认知的人，恰好也在练一门以身体为方法的功夫——
+              这不是巧合。
+            </p>
+            <ul class="facts" data-reveal>
+              <li><span>山东省</span>竞技推手比赛 亚军</li>
+              <li><span>国内 / 国际</span>武术套路比赛获奖数次</li>
+              <li><span>其余</span>诗词 · 咖啡 · 跳伞 · 古琴 · 健身 · 徒步</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Ⅴ 产品 -->
+        <article class="lang" data-num="Ⅴ" data-label="产品" data-year="2019 — 至今">
+          <header class="lang-head">
+            <p class="lang-kicker" data-reveal>第五种语言</p>
+            <h3 data-reveal>产品</h3>
+            <p class="lang-sub" data-reveal>没有产品经理的程序员是盲目的，没有程序员的产品经理是空洞的。</p>
+          </header>
+          <div class="lang-body">
+            <p data-reveal>
+              2014 年我开始做<strong>「思庐哲学」</strong>，2019 年成立公司。
+              十年下来，它长成了国内哲学教育的头部品牌，孵化出子品牌
+              「哲学前沿 philontier」与「四线段」。
+            </p>
+            <p data-reveal>
+              我提出 PCE（Philosophy-Communication-Education）框架，
+              自研哲学人文学习系统 PRS，做「研—教—学—测—馈」一体的学习生态；
+              把 SEO/SEM、KOL/KOC、PUGC-AIGC 这些互联网成熟打法搬进哲学传播。
+            </p>
+
+            <div class="metrics" data-reveal>
+              <div class="metric"><b data-count="60" data-suffix="万+">60万+</b><span>矩阵媒体用户</span></div>
+              <div class="metric"><b data-count="2000" data-suffix="万+">2000万+</b><span>年度内容阅读量</span></div>
+              <div class="metric"><b data-count="300" data-suffix="+">300+</b><span>优质作品产出</span></div>
+              <div class="metric"><b data-count="100" data-suffix="+">100+</b><span>每年为哲学专业提供岗位（人次）</span></div>
+            </div>
+
+            <ul class="facts" data-reveal>
+              <li><span>荣誉</span>腾讯新闻·教育影响力在线教育品牌</li>
+              <li><span>荣誉</span>小鹅通年度新锐品牌</li>
+              <li><span>入选</span>上海市创业基金「雏鹰计划」</li>
+              <li><span>合作</span>中信出版社 · 喜马拉雅 · 三联中读 · MONO 等 50+ 项目</li>
+            </ul>
+
+            <!-- AIAA：次于思庐，不抢主位 -->
+            <aside class="side-project" data-reveal>
+              <p class="side-project-kicker">开源共创</p>
+              <h4 class="side-project-title">AI对齐研究院（AIAA）</h4>
+              <p>
+                联合思庐旗下 Logos.AI 发起。致力于推动 AI 价值对齐与
+                <strong>道德机器（Mochine）</strong>建构——发布研究与产业报告，共创对齐知识库。
+                对齐不只是工程：首期招募百余人报名，覆盖清华、复旦、中科院，以及 MIT、芝加哥大学等；
+                计划一半以上成员来自伦理学与哲学，与技术背景研究员一起做文献共读、课题写作与政策解读，
+                试图在硅谷叙事之外再建一块学术阵地。
+              </p>
+              <p class="side-project-link">
+                <a href="https://mp.weixin.qq.com/s/C2OZ1V9oEV272EMN6m-bXw" target="_blank" rel="noopener noreferrer">成立公告与研究员招募 ↗</a>
+              </p>
+            </aside>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══════════ 3. 作品 ══════════ -->
+    <section id="works" class="act act-works" aria-labelledby="works-h">
+      <p class="eyebrow" data-reveal>作品　Selected Works</p>
+      <h2 class="act-title" id="works-h" data-reveal>写下来的部分。</h2>
+      <p class="act-lede" data-reveal>
+        已发表论文 9 篇，参与编写著作 1 部，受邀参加国内外学术会议 10 余次，
+        参与国家及教育部课题 4 项，主持校级课题 1 项。以下为其中六篇。
+      </p>
+
+      <ol class="papers">
+        <li class="paper" data-reveal>
+          <span class="paper-year">2024</span>
+          <div class="paper-main">
+            <h3>
+              <a
+                href="https://doi.org/10.1007/s10676-024-09818-x"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Possibilities and challenges in the moral growth of large language models: a philosophical perspective<span class="paper-arrow" aria-hidden="true">↗</span></a>
+            </h3>
+            <p class="paper-meta"><em>Ethics and Information Technology</em>　27(9), 2024　·　AHCI / SSCI　·　共同第一作者　·　<span class="paper-oa">开放获取</span></p>
+          </div>
+          <span class="paper-tag">机器伦理</span>
+        </li>
+        <li class="paper" data-reveal>
+          <span class="paper-year">2024</span>
+          <div class="paper-main">
+            <h3>有知识的无知：大模型的道德归责</h3>
+            <p class="paper-meta"><em>自然辩证法通讯</em>　CSSCI　·　独立作者</p>
+          </div>
+          <span class="paper-tag">AI 伦理</span>
+        </li>
+        <li class="paper" data-reveal>
+          <span class="paper-year">2019</span>
+          <div class="paper-main">
+            <h3>具身直通论：他心问题的当代视角</h3>
+            <p class="paper-meta"><em>哲学动态</em>　CSSCI　·　独立作者</p>
+          </div>
+          <span class="paper-tag">心灵哲学</span>
+        </li>
+        <li class="paper" data-reveal>
+          <span class="paper-year">2019</span>
+          <div class="paper-main">
+            <h3>智者必怀仁？智慧与美德的关系辨析</h3>
+            <p class="paper-meta"><em>心理科学</em>　CSSCI　·　合作</p>
+          </div>
+          <span class="paper-tag">道德心理学</span>
+        </li>
+        <li class="paper" data-reveal>
+          <span class="paper-year">2018</span>
+          <div class="paper-main">
+            <h3>天人合一心理研究范式发微</h3>
+            <p class="paper-meta"><em>心理学探新</em>　CSSCI　·　第一作者</p>
+          </div>
+          <span class="paper-tag">理论心理学</span>
+        </li>
+        <li class="paper" data-reveal>
+          <span class="paper-year">2016</span>
+          <div class="paper-main">
+            <h3>王国维人格与自杀成因的心理传记学研究</h3>
+            <p class="paper-meta"><em>岭南师范学院学报</em>　·　第一作者</p>
+          </div>
+          <span class="paper-tag">心理传记</span>
+        </li>
+      </ol>
+
+      <!-- 会议 / 讲台 -->
+      <div class="podium" data-reveal>
+        <p class="podium-label">讲台</p>
+        <div class="marquee" aria-label="学术会议与主办单位">
+          <div class="marquee-row">
+            <span>第 24 届世界哲学大会</span><i>◦</i>
+            <span>中国伦理学会</span><i>◦</i>
+            <span>中国自然辩证法研究会</span><i>◦</i>
+            <span>中国心理学会理论心理学与心理学史专委会</span><i>◦</i>
+            <span>中国现代外国哲学学会分析哲学专委会</span><i>◦</i>
+            <span>中国社会心理学会</span><i>◦</i>
+            <span>北京大学</span><i>◦</i>
+            <span>中国人民大学</span><i>◦</i>
+            <span>华东师范大学</span><i>◦</i>
+            <span>上海大学</span><i>◦</i>
+            <span>中科院 &amp; 富勒神学院</span><i>◦</i>
+          </div>
+        </div>
+        <p class="podium-note">
+          会议报告 10 余次，其中论文一等奖 2 次、二等奖 3 次、优秀奖 2 次。
+          报告题目包括《LLMs 的对齐问题与伦理错位》《机器元伦理学及其三个困境》
+          《作为道德主体的具身人工智能》《〈论语〉中的他心问题》《The Error of Error Theory》。
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 4. 信念 ══════════ -->
+    <section id="credo" class="act act-credo" aria-labelledby="credo-h">
+      <p class="eyebrow" data-reveal>信念　Credo</p>
+      <h2 class="act-title" id="credo-h" data-reveal>我相信的几件事。</h2>
+
+      <div class="credos">
+        <blockquote class="credo" data-reveal>
+          <p>哲学生应该去做产品经理。产品经理不仅要懂需求、懂市场，还要懂人性、懂本质、有想象力——哲学生擅长后者。<strong>没有产品经理的程序员是盲目的，没有程序员的产品经理是空洞的。</strong>所以，去做吧。</p>
+          <cite>论「文科生能做什么」</cite>
+        </blockquote>
+
+        <blockquote class="credo" data-reveal>
+          <p>我曾非常非常郑重地思考过我生活的下限。结论是：在不考虑生育的情况下，我能接受乞讨、拾荒和隐居种地。<strong>当我想明白这一刻的时候，就可以不受沉没成本的裹挟了</strong>——体面、稳定、收入、名声、世俗期望，都是沉没成本。</p>
+          <cite>论勇气</cite>
+        </blockquote>
+
+        <blockquote class="credo" data-reveal>
+          <p>大多数人都不缺乏支配时间的能力，可能只是缺乏<strong>支配心理空间</strong>的能力。我们以为没时间做一件事的时候，其实是没有心理空间做这件事。那些时间去哪了呢？紧张、焦虑、内耗、刷小红书。</p>
+          <cite>论时间</cite>
+        </blockquote>
+
+        <blockquote class="credo" data-reveal>
+          <p>创业初期我喊过要做「文科界的马斯克」「精神世界的房地产」。这些年实践下来发现是极难的——<strong>精神世界自有家园，不需要房地产行业，更不需要泡沫。</strong></p>
+          <cite>论一句喊错了的口号</cite>
+        </blockquote>
+
+        <blockquote class="credo" data-reveal>
+          <p>我常和同学做一个假设性提问：<strong>一篇论文的好坏，是写完那一刻决定的，还是发表那一刻决定的？</strong>如果深陷知识工业化，我们会丧失对理论的审美能力。效率至上，也可能伴随着本质主义的缺失。</p>
+          <cite>论学术</cite>
+        </blockquote>
+
+        <blockquote class="credo" data-reveal>
+          <p>至于创业，我不建议创业。如果不是出于兴趣，或者一种<strong>类似于疾病的、不能自已的冲动</strong>，创业是所有可能选择中最差的一个。</p>
+          <cite>论创业</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ══════════ 5. 现在 ══════════ -->
+    <section id="now" class="act act-now" aria-labelledby="now-h">
+      <div class="now-glow" aria-hidden="true"></div>
+
+      <p class="eyebrow" data-reveal>现在　Now</p>
+      <h2 class="now-title" id="now-h">
+        <span data-split>第五种语言，</span>
+        <span data-split data-delay="240">叫 Qualia。</span>
+      </h2>
+
+      <div class="now-body">
+        <p data-reveal>
+          在哲学里，<em>qualia</em> 指意识经验中那些不可还原的主观感受质——
+          这一抹红对你究竟怎样，疼之为疼，失落之为失落。
+          它无法被第三人称完全转述，也无法被批量生成。
+          <strong>它正是他心问题最核心的那块石头。</strong>
+        </p>
+        <p data-reveal>
+          十二年里我一直在问：我怎么知道你也有感受。
+          现在我不再试图证明它——<strong>我替你把它留下来。</strong>
+        </p>
+        <p data-reveal>
+          Qualia 颗粒是一个 AI native 的第一人称记忆产品。
+          睡前三分钟，你开口说话，它顺着你的话追问，写成像你自己写的文字；
+          原话永远保留，叙述权在你手里。
+        </p>
+        <p class="now-honest" data-reveal>
+          我在采访里说过，这「是一个无论看起来还是实际上都失败率极高的项目」。
+          我知道。我还是做了。
+        </p>
+      </div>
+
+      <div class="now-links" data-reveal>
+        <a class="btn btn-primary" href="index.html">认识 Qualia 颗粒</a>
+        <a class="btn btn-ghost" href="investors.html">给投资人的一页</a>
+      </div>
+    </section>
+
+    <!-- ══════════ 6. 联系 ══════════ -->
+    <section id="contact" class="act act-contact" aria-labelledby="contact-h">
+      <p class="eyebrow" data-reveal>联系　Get in Touch</p>
+      <h2 class="act-title" id="contact-h" data-reveal>说句话。</h2>
+
+      <div class="contact-grid">
+        <div class="contact-card" data-reveal>
+          <p class="contact-label">Email</p>
+          <a class="contact-value" href="mailto:weiwang@siluphil.cn">weiwang@siluphil.cn</a>
+        </div>
+
+        <div class="contact-card" data-reveal>
+          <p class="contact-label">微信</p>
+          <img class="contact-qr" src="assets/founder-wechat-qr.png" width="150" height="150" alt="王炜的微信二维码" loading="lazy" />
+        </div>
+
+        <div class="contact-card contact-card--links" data-reveal>
+          <p class="contact-label">别处</p>
+          <ul>
+            <li><a href="https://page.om.qq.com/page/ONFcRmuuPBAVLeb2glek8DtA0?ADTAG=tgi.wx.share.message" target="_blank" rel="noopener noreferrer">腾讯新闻 · 思庐哲学专访 ↗</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/4z_XgJqESslQ1WuB7xbdQQ" target="_blank" rel="noopener noreferrer">复旦大学哲学学院采访 ↗</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/2MssM1yXISZR2een0wOLjA" target="_blank" rel="noopener noreferrer">小鹅通官方报道 ↗</a></li>
+            <li><a href="https://doi.org/10.1007/s10676-024-09818-x" target="_blank" rel="noopener noreferrer">大模型的道德生长 · 论文全文 ↗</a></li>
+            <li><a href="https://plato.stanford.edu/entries/qualia/" target="_blank" rel="noopener noreferrer">斯坦福哲学百科 · Qualia ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="coda" data-reveal>
+        「我认为未来要做的事情应该兼具医生和厨师的性质——<br />
+        <strong>医治愚昧，制造精神食粮。</strong>」
+      </p>
+      <p class="coda-src" data-reveal>—— 王炜，写于高中，仍在执行中</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span class="footer-brand">王炜　Adrian Wang</span>
+    <span class="footer-meta">The Problem of Other Minds　·　First Person</span>
+  </footer>
+
+  <script src="founder.js"></script>
+</body>
+</html>
